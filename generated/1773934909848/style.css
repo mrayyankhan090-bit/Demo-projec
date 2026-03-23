@@ -1,0 +1,68 @@
+/* Universal box-sizing reset for consistent layout */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Body Styling: Sets up the overall page look */
+body {
+    font-family: 'Poppins', sans-serif; /* Modern, clean font from Google Fonts */
+    /* Soft, refreshing blue gradient background */
+    background: linear-gradient(135deg, #e0f2f7 0%, #c4e4f1 100%);
+    min-height: 100vh; /* Ensures the body takes at least the full viewport height */
+    display: flex; /* Uses Flexbox for potential future content centering */
+    justify-content: center; /* Centers content horizontally (if any) */
+    align-items: center; /* Centers content vertically (if any) */
+    overflow: hidden; /* Prevents scrollbars, especially important for fixed elements */
+    color: #333; /* Default dark text color for readability */
+}
+
+/* Side Branding Element: The core component of the request */
+.side-branding {
+    position: fixed; /* Stays in place when the user scrolls */
+    right: 0; /* Aligns the element to the right edge of the viewport */
+    top: 0; /* Aligns the element to the top edge of the viewport */
+    height: 100vh; /* Makes the element take up the full height of the viewport */
+    width: 60px; /* A fixed narrow width to create a vertical strip */
+    display: flex; /* Uses Flexbox to center the text content within the strip */
+    align-items: center; /* Centers the text element vertically within the strip */
+    justify-content: center; /* Centers the text element horizontally within the strip */
+    /* Semi-transparent white background for a modern, frosted glass effect */
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(8px); /* Applies the frosted glass blur effect */
+    box-shadow: -6px 0 20px rgba(0, 0, 0, 0.15); /* Soft shadow for depth and separation from the background */
+    border-left: 1px solid rgba(255, 255, 255, 0.4); /* Subtle left border for added definition */
+    z-index: 1000; /* Ensures the branding element stays on top of other page content */
+    user-select: none; /* Prevents users from selecting the text, enhancing its design element feel */
+    transition: width 0.3s ease; /* Smooth transition for any future interactions (e.g., hover effects) */
+}
+
+.side-branding span {
+    color: #2c5282; /* A deep, elegant blue for the text color */
+    font-size: 1.1em; /* Slightly larger font size for prominence */
+    font-weight: 600; /* Semi-bold text for better emphasis */
+    letter-spacing: 1px; /* Slightly increased letter spacing for improved readability and design */
+    text-transform: uppercase; /* Converts text to all caps for a modern, stylistic touch */
+    white-space: nowrap; /* Prevents the text from wrapping to the next line */
+    /* Sets the writing mode to vertical, right-to-left. For a single line, this displays text from top to bottom. */
+    writing-mode: vertical-rl;
+    /* Ensures characters like hyphens or parentheses maintain their natural orientation in vertical text */
+    text-orientation: mixed;
+}
+
+/* Responsive Design: Adjustments for different screen sizes */
+@media (max-width: 768px) {
+    .side-branding {
+        width: 40px; /* Narrows the strip on medium-sized screens (tablets) */
+        font-size: 0.9em; /* Reduces font size slightly */
+    }
+}
+
+@media (max-width: 480px) {
+    .side-branding {
+        width: 30px; /* Narrows further on small screens (mobile phones) */
+        font-size: 0.8em; /* Reduces font size further */
+        /* For a single-purpose site like this, it's fine. In a complex app, you might hide it or reposition it. */
+    }
+}

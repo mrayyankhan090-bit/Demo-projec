@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew & Bloom - Coffee Shop</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Playfair Display for headings, Poppins for body text -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for social icons and mobile menu icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar container">
+            <a href="#home" class="logo">Brew & Bloom</a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-list" id="navList">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#location">Location</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Savor the Moment. Sip the Perfection.</h1>
+                <p>Experience artisanal coffee and delightful pastries in a cozy atmosphere that feels like home.</p>
+                <a href="#menu" class="btn primary-btn">Explore Our Menu</a>
+            </div>
+        </section>
+
+        <section id="about" class="about-section container section-padding">
+            <h2>Our Story</h2>
+            <div class="about-content">
+                <img src="https://images.unsplash.com/photo-1509785307050-dc871981143a?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Coffee shop interior" classn="about-img">
+                <div class="about-text">
+                    <p>Founded with a passion for exceptional coffee and community, Brew & Bloom is more than just a coffee shop. It's a sanctuary where every cup tells a story, and every visit feels like coming home. We meticulously source the finest beans from sustainable farms, roast them to perfection, and craft each drink with love and precision.</p>
+                    <p>Our commitment extends beyond your cup, supporting fair trade practices and local artists. Come in, relax, and let us elevate your coffee experience from the first aroma to the last satisfying drop.</p>
+                    <a href="#contact" class="btn secondary-btn">Visit Us Today</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-section section-padding">
+            <div class="container">
+                <h2>Our Signature Brews</h2>
+                <p class="section-subtitle">Hand-crafted beverages to delight your senses.</p>
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1541167710350-f3b1456a0046?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Espresso">
+                        <h3>Espresso Elegance</h3>
+                        <p>A rich, concentrated shot of our finest house blend, perfectly extracted.</p>
+                        <span class="price">$3.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1509042239860-f550ce7103ea?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Latte">
+                        <h3>Velvet Latte</h3>
+                        <p>Smooth espresso with velvety steamed milk, topped with delicate foam art.</p>
+                        <span class="price">$5.00</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1563220807-ac32ae62f033?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Cappuccino">
+                        <h3>Classic Cappuccino</h3>
+                        <p>Equal parts espresso, steamed milk, and airy foam, sprinkled with cocoa.</p>
+                        <span class="price">$4.75</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1521017436040-d79ebfba8f26?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Cold Brew">
+                        <h3>Artisan Cold Brew</h3>
+                        <p>Slow-steeped for 24 hours, delivering a smooth, low-acid, and refreshing experience.</p>
+                        <span class="price">$5.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1506619216599-9d16d0903ce8?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Croissant">
+                        <h3>Fluffy Croissant</h3>
+                        <p>Freshly baked, buttery, and flaky – perfect with any coffee.</p>
+                        <span class="price">$4.00</span>
+                    </div>
+                    <div class="menu-item">
+                        <img src="https://images.unsplash.com/photo-1511993214155-ac1d4e0e2e50?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Chocolate Cake">
+                        <h3>Decadent Brownie</h3>
+                        <p>Rich, fudgy chocolate brownie with a crisp top. A perfect sweet treat.</p>
+                        <span class="price">$4.50</span>
+                    </div>
+                </div>
+                <a href="#" class="btn primary-btn">View Full Menu & Pastries</a>
+            </div>
+        </section>
+
+        <section id="location" class="location-section section-padding">
+            <div class="container">
+                <h2>Visit Us</h2>
+                <p class="section-subtitle">Find your nearest Brew & Bloom cafe.</p>
+                <div class="location-content">
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.221598463942!2d144.9625143153205!3d-37.81734507975107!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6ad642bdfb3d077d%3A0x6d9f1e1b2f7a07d!2sFederation%20Square!5e0!3m2!1sen!2sau!4v1678888888888!5m2!1sen!2sau" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                    <div class="contact-info" id="contact">
+                        <h3>Brew & Bloom Coffee</h3>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Coffee Lane, Flavor Town, CA 90210</p>
+                        <p><strong>Hours:</strong></p>
+                        <ul>
+                            <li><i class="far fa-clock"></i> Mon - Fri: 7:00 AM - 6:00 PM</li>
+                            <li><i class="far fa-clock"></i> Sat - Sun: 8:00 AM - 5:00 PM</li>
+                        </ul>
+                        <p><i class="fas fa-phone"></i> <a href="tel:+15551234567">(555) 123-4567</a></p>
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:info@brewandbloom.com">info@brewandbloom.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2023 Brew & Bloom. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <footer style="text-align: center; padding: 20px; background-color: #f0f0f0; font-size: 14px; color: #666;">
+        Made by Muhammad Rayyan Ashraf
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,162 @@
+/* Basic Reset & Body Styling */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #001220, #000a12);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #e0e0e0;
+    overflow: hidden;
+}
+
+/* Calculator Container */
+.calculator {
+    background-color: #1a1a1a;
+    border-radius: 1.5rem;
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.5), 0 0.5rem 1rem rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    display: grid;
+    grid-template-rows: auto 1fr;
+    width: 100%;
+    max-width: 400px; /* Optimal width for a calculator */
+    aspect-ratio: 3/5; /* Maintain aspect ratio */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Display Area */
+.display {
+    padding: 1.5rem;
+    background-color: #2c2c2c;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: flex-end;
+    word-wrap: break-word;
+    word-break: break-all;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.display .current-operand {
+    color: #ffffff;
+    font-size: 3rem;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+    letter-spacing: 0.05rem;
+}
+
+/* Keypad */
+.keypad {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px; /* Visual separation for buttons */
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 0.5rem;
+}
+
+/* Button Styling */
+.keypad button {
+    cursor: pointer;
+    font-size: 1.4rem;
+    background-color: #333333;
+    border: none;
+    outline: none;
+    padding: 1rem 0.5rem;
+    color: #e0e0e0;
+    transition: background-color 0.2s ease, transform 0.1s ease, color 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 0.5rem;
+    user-select: none; /* Prevent text selection */
+}
+
+.keypad button:hover {
+    background-color: #444444;
+    box-shadow: 0 0 1rem rgba(0, 0, 0, 0.2);
+}
+
+.keypad button:active {
+    transform: translateY(1px);
+    background-color: #555555;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+/* Specific Button Styles */
+button[data-operator], button[data-function], button[data-constant] {
+    background-color: #555555;
+    color: #aaddff; /* Blue for operators/functions */
+}
+
+button[data-operator]:hover, button[data-function]:hover, button[data-constant]:hover {
+    background-color: #666666;
+    color: #ccedff;
+}
+
+button[data-clear] {
+    background-color: #d9534f; /* Red for Clear */
+    color: #ffffff;
+}
+
+button[data-clear]:hover {
+    background-color: #c9302c;
+}
+
+button[data-delete] {
+    background-color: #f0ad4e; /* Orange for Delete */
+    color: #ffffff;
+}
+
+button[data-delete]:hover {
+    background-color: #ec971f;
+}
+
+button[data-equals] {
+    background-color: #5cb85c; /* Green for Equals */
+    color: #ffffff;
+    font-weight: bold;
+    font-size: 1.6rem;
+}
+
+button[data-equals]:hover {
+    background-color: #4cae4c;
+}
+
+/* Spanning Buttons */
+.span-two-clear {
+    grid-column: span 2;
+}
+.span-two-equals {
+    grid-column: span 2;
+}
+
+/* Responsive Design */
+@media (max-width: 500px) {
+    .calculator {
+        border-radius: 0; /* Full width on small screens */
+        width: 100%;
+        height: 100vh;
+        max-width: none;
+        aspect-ratio: auto;
+    }
+
+    .display .current-operand {
+        font-size: 2.5rem;
+    }
+
+    .keypad button {
+        font-size: 1.2rem;
+        padding: 0.8rem 0.4rem;
+    }
+}
+
+@media (max-height: 700px) and (max-width: 500px) {
+    body {
+        min-height: initial;
+    }
+    .calculator {
+        height: 100%;
+    }
+}
